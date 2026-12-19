@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Obaid Ullah Khan, Senior Software Engineer in Islamabad, Pakistan: Azure microservices, Python, Go, secure backends, applied AI and RAG" src="assets/banner-dark.svg" width="100%">
+  <img alt="Obaid Ullah Khan, Senior Software Engineer in Islamabad, Pakistan: Azure microservices, Python, secure backends, applied AI and RAG" src="assets/banner-dark.svg" width="100%">
 </picture>
 
 <div align="center">
@@ -8,7 +8,7 @@
 # Obaid Ullah Khan
 
 ### Senior Software Engineer · Secure cloud backends · AI chatbots & RAG
-**Python · C# / .NET · Go · Azure · Google Cloud** · Islamabad, Pakistan 🇵🇰 · Open to remote work and relocation
+**Python · C# / .NET · Azure · Google Cloud** · Islamabad, Pakistan 🇵🇰 · Open to remote work and relocation
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-obaidullahkhankhail.netlify.app-6758ff?style=for-the-badge&logo=netlify&logoColor=white)](https://obaidullahkhankhail.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidullahkhankhail/)
@@ -28,10 +28,10 @@
 | | |
 | --- | --- |
 | **Role** | Senior Software Engineer at [TEO International](https://www.teo-intl.com/) (since April 2022) |
-| **Experience** | 5+ years in software engineering, backend developer on 3 production products |
+| **Experience** | 4+ years in software engineering, backend developer on 3 production products |
 | **Location** | Islamabad, Pakistan (UTC+5), open to remote and relocation |
 | **Specialities** | Secure application development · microservices and APIs · cloud (Azure, Google Cloud) · AI chatbots and RAG |
-| **Main languages** | Python, C# (.NET 8), Go, with Next.js and TypeScript in progress |
+| **Main languages** | Python, C# (.NET 8), with Next.js and TypeScript in progress |
 | **Certified** | Google Cloud Generative AI Leader · Associate Cloud Engineer · Cloud Digital Leader |
 | **Published** | IEEE TechDev 2024, NLP code-reuse recommendation with BERT and CodeBERT |
 | **Contact** | [Portfolio form](https://obaidullahkhankhail.netlify.app/#contact) · [LinkedIn](https://www.linkedin.com/in/obaidullahkhankhail/) |
@@ -41,7 +41,7 @@
 I build **secure, scalable cloud backends** and put **AI to work inside them**. At TEO International I have been a backend developer on three production products: a live mosque platform, an asset-tracking cloud platform and a healthcare AI platform.
 
 - 🔒 **Secure by design.** Authentication and authorization, input validation, secrets management and security-minded code review, following the OWASP Top 10.
-- 🏗️ **Backends that scale.** Hexagonal microservices in **C# 12 / .NET 8**, plus **Python** and **Go** services over REST, gRPC and WebSocket, on **Azure** with CI/CD.
+- 🏗️ **Backends that scale.** Hexagonal microservices in **C# 12 / .NET 8**, plus **Python** services over REST, gRPC and WebSocket, on **Azure** with CI/CD.
 - 🤖 **Applied AI.** Chatbots and **RAG** (embeddings, vector search, grounded answers with citations), AI agents and document automation with Azure AI.
 - ✅ **Quality.** Unit tests, code reviews, CI/CD and monitoring, using AI tools to generate tests and catch issues earlier.
 - 📚 **Learning now.** Next.js and TypeScript.
@@ -55,12 +55,10 @@ I build **secure, scalable cloud backends** and put **AI to work inside them**. 
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512bd4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET%208-512bd4?style=flat-square&logo=dotnet&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00add8?style=flat-square&logo=go&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078d4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285f4?style=flat-square&logo=googlecloud&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7b42bc?style=flat-square&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=grpc&logoColor=white)
 ![Cosmos DB](https://img.shields.io/badge/Cosmos%20DB-0078d4?style=flat-square&logo=microsoftazure&logoColor=white)
@@ -75,9 +73,9 @@ I build **secure, scalable cloud backends** and put **AI to work inside them**. 
 
 | Area | What I use |
 | --- | --- |
-| **Languages** | Python, C#, Go, TypeScript, C++, Dart, Java, MATLAB |
-| **Backend & APIs** | .NET 8, FastAPI, Gin, REST, gRPC, WebSocket, OpenAPI, Hexagonal Architecture, microservices |
-| **Cloud** | Azure (Storage, Cosmos DB, AD B2C, API Management, Application Insights), Google Cloud, Terraform |
+| **Languages** | Python, C#, TypeScript, C++, MATLAB |
+| **Backend & APIs** | .NET 8, FastAPI, REST, gRPC, WebSocket, OpenAPI, Hexagonal Architecture, microservices |
+| **Cloud** | Azure (Storage, Cosmos DB, AD B2C, API Management, Application Insights), Google Cloud |
 | **AI** | Chatbots, RAG, vector search, AI agents (Google ADK), Azure AI Document Intelligence, Azure Vision AI, TensorFlow Lite, BERT, CodeBERT |
 | **Security** | Secure API design, OWASP Top 10, Azure AD B2C, API gateway protection, secrets management, security-minded code review |
 | **DevOps & data** | Docker, Git, CI/CD (Azure DevOps), Cosmos DB, MongoDB, MySQL, Redis, Firebase |
@@ -89,7 +87,7 @@ I build **secure, scalable cloud backends** and put **AI to work inside them**. 
 | **[My-Masjid](https://my-masjid.com/)** | Live mosque platform. Backend services, onboarding automation (Azure Vision AI and Document Intelligence) and the visual themes for the web and mobile apps. |
 | **Healthcare AI platform** | Backend developer on a client platform with AI-assisted documentation. Details are generic to protect confidentiality. |
 | **Asset-tracking cloud platform** | Backend work and Azure DevOps CI/CD on a client cloud platform (high level). |
-| **Go e-commerce backend** | gRPC microservices and REST APIs (Gin) with MySQL, Firebase and Redis, containerised with Docker and documented with OpenAPI. |
+| **E-commerce backend (earlier personal project)** | gRPC microservices and REST APIs with MySQL, Firebase and Redis, containerised with Docker and documented with OpenAPI. |
 | **Code re-use recommendation** | Python NLP system with BERT and CodeBERT, [published at IEEE TechDev 2024](https://ieeexplore.ieee.org/document/10899344). |
 
 Full case studies, a live RAG demo and a showreel are on the **[portfolio](https://obaidullahkhankhail.netlify.app/)**.
@@ -118,7 +116,7 @@ Hands-on skill badges include Cloud Security Fundamentals, Terraform on Google C
 ```text
  understand  ->  design  ->  build  ->  secure & test  ->  ship  ->  monitor
  (map data      (hexagonal  (Python, C#,  (OWASP checks,   (CI/CD    (Application
-  and flows)     services)   Go APIs)      unit tests,      on Azure)  Insights)
+  and flows)     services)   APIs)         unit tests,      on Azure)  Insights)
                                           code review)
 ```
 
@@ -130,7 +128,7 @@ Hands-on skill badges include Cloud Security Fundamentals, Terraform on Google C
 |:--|:--|
 | 📍 Based in | Islamabad, Pakistan (UTC+5) |
 | 🛠️ Building | Secure cloud backends and applied AI (RAG, agents) |
-| 🧰 Daily stack | Python · Go · C#/.NET · Azure |
+| 🧰 Daily stack | Python · C#/.NET · Azure |
 | 🤝 Open to | Senior backend / AI engineering roles and select freelance work |
 | ✉️ Reach me | [Portfolio contact form](https://obaidullahkhankhail.netlify.app/#contact) |
 
@@ -147,13 +145,13 @@ Hands-on skill badges include Cloud Security Fundamentals, Terraform on Google C
 <details>
 <summary><b>Who is Obaid Ullah Khan?</b></summary>
 
-Obaid Ullah Khan is a Senior Software Engineer in Islamabad, Pakistan with 5+ years of experience building secure cloud backends and AI-powered products with Python, C#/.NET, Go and Azure. He works at TEO International and has been a backend developer on three production products.
+Obaid Ullah Khan is a Senior Software Engineer in Islamabad, Pakistan with 4+ years of experience building secure cloud backends and AI-powered products with Python, C#/.NET and Azure. He works at TEO International and has been a backend developer on three production products.
 </details>
 
 <details>
 <summary><b>Can he build AI chatbots and RAG systems?</b></summary>
 
-Yes. He builds retrieval-augmented generation (RAG) chatbots that answer from a company's own documents, using embeddings, vector search, source citations, guardrails and evaluation. He also automates document-heavy workflows with Azure AI.
+Yes. He builds retrieval-augmented generation (RAG) chatbots that answer from a company's own documents, using embeddings, vector search, source citations, and guardrails. He also automates document-heavy workflows with Azure AI.
 </details>
 
 <details>
@@ -165,7 +163,7 @@ Yes. He designs for security from the start: authentication and authorization wi
 <details>
 <summary><b>What technologies does he use?</b></summary>
 
-Python, C# with .NET 8, Go and TypeScript; Azure and Google Cloud; microservices with REST, gRPC and WebSocket; Cosmos DB, MongoDB, MySQL and Redis; Docker, Terraform and CI/CD. He is learning Next.js.
+Python, C# with .NET 8 and TypeScript; Azure and Google Cloud; microservices with REST, gRPC and WebSocket; Cosmos DB, MongoDB, MySQL and Redis; Docker and CI/CD. He is learning Next.js.
 </details>
 
 <details>
@@ -191,7 +189,7 @@ Google Cloud Generative AI Leader, Google Cloud Associate Cloud Engineer and Goo
 </div>
 
 <!--
-  Search keywords: senior software engineer Islamabad Pakistan, Python developer, .NET developer, C# developer, Golang developer,
+  Search keywords: senior software engineer Islamabad Pakistan, Python developer, .NET developer, C# developer,
   Azure developer, backend developer, microservices, gRPC, REST API, secure application development, OWASP, AI engineer,
   RAG chatbot developer, generative AI, Azure AI, Google Cloud certified, Next.js, remote software engineer, hire.
 -->
